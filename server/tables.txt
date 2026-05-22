@@ -1,0 +1,105 @@
+CREATE TABLE users
+( id INT AUTO_INCREMENT PRIMARY KEY,
+	first_name text,
+	last_name text,
+	username text,
+    password text,
+	gender text,
+	contact_number text,
+	email text,
+	address text,
+	profile_image text,
+    role text,
+    status text,
+	token text,
+    created_date text,
+    created_time text,
+    created_by text
+);
+
+CREATE TABLE complaint
+( id INT AUTO_INCREMENT PRIMARY KEY,
+    name text,
+    contact_number text,
+    email text,
+    address text,
+    city_ref_id text,
+    purchase_date text,
+    item_ref_id text,
+    description text,
+    complaint_number text,
+    technician_ref_id text,
+    assign_date text,
+    assign_time text,
+    technician_note text,
+    status text,
+    before_trash_status text,
+    completed_status_desc text,
+    completed_date text,
+    completed_time text,
+    bill_document text,
+    bill_amount text,
+    payment_desc text,
+    closed_status_desc text,
+    closed_date text,
+    closed_time text,
+    insert_date text,
+    insert_time text,
+    created_by text
+);
+
+CREATE TABLE technician
+( id INT AUTO_INCREMENT PRIMARY KEY,
+    name text,
+    contact_number text,
+    email text,
+    address text,
+    description text,
+    profile_image text,
+    documents text,
+    status text,
+    insert_date text,
+    insert_time text,
+    created_by text
+);
+
+CREATE TABLE categories
+( id INT AUTO_INCREMENT PRIMARY KEY,
+    name text,
+    description text,
+    insert_date text,
+    insert_time text,
+    created_by text
+);
+
+CREATE TABLE sub_categories
+( id INT AUTO_INCREMENT PRIMARY KEY,
+    name text,
+    category_ref_id text,
+    insert_date text,
+    insert_time text,
+    created_by text
+);
+
+
+CREATE TABLE items
+( id INT AUTO_INCREMENT PRIMARY KEY,
+    name text,
+    item_img text,
+    category_ref_id text,
+    sub_category_ref_id text,
+    description text,
+    status text,
+    insert_date text,
+    insert_time text,
+    created_by text
+);
+
+CREATE TABLE cities
+( id INT AUTO_INCREMENT PRIMARY KEY,
+    name text,
+    province text
+);
+
+
+

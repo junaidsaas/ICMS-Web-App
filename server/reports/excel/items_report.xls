@@ -1,0 +1,36 @@
+
+        <html>
+					<head>
+						<title>Reporting</title>
+						<link href="http://localhost/myProjects/react/YushinCMS/YushinCMS/public/css/util.css?l=er" rel="stylesheet" type="text/css"/>
+						<link href="http://localhost/myProjects/react/YushinCMS/YushinCMS/public/css/reports.css?l=er" rel="stylesheet" type="text/css"/>
+						<!--[if gte mso 9]>
+						<xml>
+								<x:ExcelWorkbook>
+										<x:ExcelWorksheets>
+												<x:ExcelWorksheet>
+														<x:Name>Sheet 1</x:Name>
+														<x:WorksheetOptions>
+																<x:Print>
+																		<x:ValidPrinterInfo/>
+																</x:Print>
+														</x:WorksheetOptions>
+												</x:ExcelWorksheet>
+										</x:ExcelWorksheets>
+								</x:ExcelWorkbook>
+						</xml>
+						<![endif]-->
+					</head>
+					<body>
+						
+		<div class='text-center'>
+			<h2 class='m-0'>Items Report</h2>
+			<h3 class='m-0'>Status: All</h3>
+			<p class='m-0'>All items are listed below | Categories</p>
+		</div>
+		
+							<table class="table" width="100%" border="0">
+									<tr><th  class='th'>Sr</th><th  class='th'>Item Name</th><th  class='th'>Category</th><th  class='th'>Sub Category</th><th  class='th'>Insert Date</th><th  class='th'>Insert Time</th>
+									</tr><tr><td class='td'>1</td><td class='td'>Blender by Cambridge (Model BL-2156)</td><td class='td'>Kitchen Appliance</td><td class='td'>Blender</td><td class='td'>10-05-2019</td><td class='td'>03:54:58 PM</td></tr><tr><td class='td'>2</td><td class='td'>Cambridge BL-2236 â€“ 3-in-1 Blender â€“ 1.5 LTR â€“ Black</td><td class='td'>Kitchen Appliance</td><td class='td'>Blender</td><td class='td'>10-05-2019</td><td class='td'>03:55:30 PM</td></tr><tr><td class='td'>3</td><td class='td'>Chopper</td><td class='td'>Kitchen Appliance</td><td class='td'>Chopper</td><td class='td'>10-05-2019</td><td class='td'>03:57:27 PM</td></tr><tr><td class='td'>4</td><td class='td'>Kitchen Appliance</td><td class='td'>Kitchen Appliance</td><td class='td'>Blender</td><td class='td'>01-05-2020</td><td class='td'>08:08:12 AM</td></tr><tr><td class='td'>5</td><td class='td'>Microwave</td><td class='td'>Kitchen Appliance</td><td class='td'>Microwave oven</td><td class='td'>13-05-2020</td><td class='td'>01:23:39 PM</td></tr><tr><td class='td'>6</td><td class='td'>Cooking Range</td><td class='td'>Kitchen Appliance</td><td class='td'>Cooking Range</td><td class='td'>10-09-2020</td><td class='td'>06:47:55 PM</td></tr></table>
+					</body>
+        </html>

@@ -1,0 +1,20 @@
+.bg-side-line{
+    background-image: url('../image/left-sidebar-shadow.png');
+    background-repeat: no-repeat;
+    background-position: left top;
+    background-size: 8px 100%;
+    padding-left: 25px !important
+}
+
+.wave-bg{
+    background: url(../image/waves.png) !important;
+    background-repeat: no-repeat !important;
+    background-position: right top !important;
+}
+
+@media (max-width: 767px) {
+    .bg-side-line{
+        background-image:unset;
+        padding-left:10px !important;
+    }
+}/*End 767*/

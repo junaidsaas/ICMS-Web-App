@@ -1,0 +1,24 @@
+.headerTable{
+    border-collapse: collapse;
+    font-size:11px;
+    font-family: sans-serif;
+}
+.table{
+    border-collapse: collapse;
+    font-size:11px;
+    font-family: sans-serif;
+}
+tr:nth-child(even) {
+    background: #f9fdff;
+}
+.th{
+    background: #5db8fd;
+    color: #fff;
+    text-align:left;
+    padding:3px 3px;
+}
+.td{
+    padding: 2px;
+    border: 1px solid #ccc;
+    color: rgb(32, 32, 32);
+}
